@@ -46,28 +46,32 @@ const meetings = [{
   date: "09/05",
   title: '"Como Falar em Público e Encantar as Pessoas" - Dale Carnegie',
   subtitle: "Torne-se um comunicador e orador magistral.",
-  guest: null
+  guest: null,
+  recorded: true
 }, {
   month: "Junho",
   number: "06",
   date: "20/06",
   title: '"Essencialismo" - Greg McKeown (com Konrad Mota)',
   subtitle: "A disciplinada busca por menos.",
-  guest: null
+  guest: null,
+  recorded: true
 }, {
   month: "Julho",
   number: "07",
   date: "15/07",
   title: "Encontro de Leitores",
   subtitle: "Trocas, reflexões e experiências.",
-  guest: null
+  guest: null,
+  recorded: true
 }, {
   month: "Agosto",
   number: "08",
   date: "08/08",
   title: '"Como Decifrar Mentes" - David Lieberman',
   subtitle: "A nova ciência para desvendar o que as pessoas pensam, querem e quem elas realmente são.",
-  guest: null
+  guest: null,
+  recorded: true
 }, {
   month: "Setembro",
   number: "09",
