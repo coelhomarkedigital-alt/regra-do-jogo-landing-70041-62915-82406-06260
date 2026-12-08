@@ -78,21 +78,24 @@ const meetings = [{
   date: "12/09",
   title: '"Potencial Oculto" - Adam Grant (com Paulo Verçosa)',
   subtitle: "Como extrair o melhor de você e dos outros.",
-  guest: null
+  guest: null,
+  recorded: true
 }, {
   month: "Outubro",
   number: "10",
   date: "17/10",
   title: '"Em Busca de Sentido" - Viktor Frankl (com Konrad Mota)',
   subtitle: "Um psicólogo no campo de concentração.",
-  guest: null
+  guest: null,
+  recorded: true
 }, {
   month: "Novembro",
   number: "11",
   date: "14/11",
   title: '"Conversas Difíceis" - Bruce Patton (com Nilton Medeiros)',
   subtitle: "Como discutir o que é mais importante.",
-  guest: null
+  guest: null,
+  recorded: true
 }, {
   month: "Dezembro",
   number: "12",
